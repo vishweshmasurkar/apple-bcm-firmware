@@ -4,7 +4,7 @@ Arch Linux PKGBUILD that packages Broadcom Wi-Fi and Bluetooth firmware
 extracted from macOS, for Linux on Apple T2 and M1 Macs.
 
 > **Note:** The firmware is proprietary Apple/Broadcom material. The PKGBUILD
-> declares `license=('unknown')`, so check redistribution terms before sharing
+> declares `license=('LicenseRef-custom')`, so check redistribution terms before sharing
 > built packages.
 
 ## What it does
@@ -61,5 +61,5 @@ requests (check `dmesg | grep brcmfmac`).
 
 ## License
 
-No license is declared (`license=('unknown')`). The firmware is subject to
+No license is declared (`license=('LicenseRef-custom')`). The firmware is subject to
 Apple and Broadcom terms.
